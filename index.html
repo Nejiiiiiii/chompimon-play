@@ -98,7 +98,7 @@ body {
      IN THE CITY only (sign-in and the Journal hub are played upright: the game
      says which with window.cmMode, see scripts/screen_mode.gd).
      at01.ttf is copied next to index.html when the web version is published. -->
-<!-- cm-data {"build":1796111266,"file":"index.30287b4f51.pck","size":11129800,"sha256":"30287b4f51c694400f6a6c49cf97468828b9db823ae15537e2b4dd5e18ad97cf","min_shell":3,"app":4,"arts":[["art.9e25d8575f.pck",33170044,"29ba615184dc74168bb0110b4bcab148a3717cffa1df6cba95467a09e65508cd"],["art.9cc9b582fd.pck",25824480,"7a078f38a8e72ac0d801c5ff35d7730553927f174b519bc5a0596d100f7c91d9"],["art.3c8aebf6f4.pck",17290040,"f78b8ecd22d3ac6269ea87c004ecd7018e8c06bc4f57179cd584ac8c2ca7ecba"],["art.a45551403b.pck",23340388,"8ffaccd6b8a7a9eb43c9e99400a4489585b908ae4e95648beb82525e6f050a7a"],["art.b29e81dc92.pck",26055096,"4cbb9961a721de66e6d5fe88cffa3489f2776a3212114d6b69765b5476223b83"],["art.4b88afd6a8.pck",21622532,"4298d0cc7b7ce275da16e9907e4e977381700760bfd636f636cf4492e47858ee"],["art.38705c8064.pck",18260292,"be6cea211a3bc78ea4b707424544c46bfce24b39475f6cce1835dc03e53cbe39"],["art.ff9bf4ea27.pck",24501320,"49ad8093067747ca562f60b5188ae92c76ccacc062e09fb2e2a5086e1ebb77ce"],["art.d33bd8672c.pck",24154896,"98a66a788afdb451c49d0cabacf841144ea905604306e5f5d93089a5a329c77c"],["art.bbe78fd6c3.pck",27491208,"94b71f05be9799fe05da61da4ec71f50814c07eeda99abd5643307872fedd860"]]} -->
+<!-- cm-data {"build":1796112030,"file":"index.c43e4fb71c.pck","size":11129528,"sha256":"c43e4fb71c5a74250a9888c3c82a16acff51978369fec956ecb21b3f276a94d6","min_shell":3,"app":4,"arts":[["art.9e25d8575f.pck",33170044,"29ba615184dc74168bb0110b4bcab148a3717cffa1df6cba95467a09e65508cd"],["art.9cc9b582fd.pck",25824480,"7a078f38a8e72ac0d801c5ff35d7730553927f174b519bc5a0596d100f7c91d9"],["art.3c8aebf6f4.pck",17290040,"f78b8ecd22d3ac6269ea87c004ecd7018e8c06bc4f57179cd584ac8c2ca7ecba"],["art.a45551403b.pck",23340388,"8ffaccd6b8a7a9eb43c9e99400a4489585b908ae4e95648beb82525e6f050a7a"],["art.b29e81dc92.pck",26055096,"4cbb9961a721de66e6d5fe88cffa3489f2776a3212114d6b69765b5476223b83"],["art.4b88afd6a8.pck",21622532,"4298d0cc7b7ce275da16e9907e4e977381700760bfd636f636cf4492e47858ee"],["art.38705c8064.pck",18260292,"be6cea211a3bc78ea4b707424544c46bfce24b39475f6cce1835dc03e53cbe39"],["art.ff9bf4ea27.pck",24501320,"49ad8093067747ca562f60b5188ae92c76ccacc062e09fb2e2a5086e1ebb77ce"],["art.d33bd8672c.pck",24154896,"98a66a788afdb451c49d0cabacf841144ea905604306e5f5d93089a5a329c77c"],["art.bbe78fd6c3.pck",27491208,"94b71f05be9799fe05da61da4ec71f50814c07eeda99abd5643307872fedd860"]]} -->
 <!-- What Facebook, Messenger, X and others show when the game's link is shared
      (they drop any words an app sends along and build a card from these). -->
 <meta property="og:type" content="website">
@@ -157,7 +157,7 @@ body.cm-loading #cm-fs { display: none !important; }   /* (it would sit on the b
 // AND no heartbeat for a few seconds after it (a real crash) does.
 (() => {
   let lastBeat = 0, started = false, shown = "", suspect = 0, lastErr = "";
-  const BUILD = "30287b4f51";
+  const BUILD = "c43e4fb71c";
   window.cmBeat = () => { lastBeat = Date.now(); started = true; if (shown === "slow" || shown === "dead") hide(); };
   const box = () => {
     let b = document.getElementById("cm-help");
@@ -357,7 +357,7 @@ addEventListener("DOMContentLoaded", () => {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"mainPack":"index.30287b4f51.pck","fileSizes":{"index.30287b4f51.pck":11129800,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"mainPack":"index.c43e4fb71c.pck","fileSizes":{"index.c43e4fb71c.pck":11129528,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
