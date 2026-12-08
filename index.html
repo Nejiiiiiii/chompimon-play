@@ -98,15 +98,15 @@ body {
      IN THE CITY only (sign-in and the Journal hub are played upright: the game
      says which with window.cmMode, see scripts/screen_mode.gd).
      at01.ttf is copied next to index.html when the web version is published. -->
-<!-- cm-data {"build":1796701881,"file":"index.92844cc153.pck","size":21801520,"sha256":"92844cc153df8ff0658ebf3566e4e19cda1c8a063a81daafa13160d7cbd7f07f","min_shell":3,"app":4,"arts":[["art.fe8fe84ef2.pck",32096872,"6f242ce102b1d8bd3397cfa3607471f7a99aa00dc2c20c3d3397d1e9260e942e"],["art.b62ece62f9.pck",25395968,"34d259e57ceee8da4a2a00a595bd5a1e5f509d592eb4b6b3d2dead389add15db"],["art.6f5a2cfb1c.pck",17242636,"7f56d52b66d736fcaca237ed9f0b316f8b0376f8f9f4f9e0ec46917c3b9d33b6"],["art.153763e142.pck",23318124,"466424a95527210455e05754fbaa55711c6d137d8d7e4bf1affbb27726aec1f6"],["art.a97c125ce2.pck",25900568,"915b584686156b72c572c6747df395cf7c54160ca6bd3ce3cb98538171cda867"],["art.4b88afd6a8.pck",21622532,"4298d0cc7b7ce275da16e9907e4e977381700760bfd636f636cf4492e47858ee"],["art.3f7d0196e5.pck",18086476,"6a802f835f6b5a494927709795f276a28682050105c1e8cc01e992bd4c57e69f"],["art.3f339117cd.pck",24117624,"99f1165d2438afaaf64e2b228e28c6add345ee3d9d96cd0d05923db415cc80bc"],["art.cf33e44e54.pck",23926864,"d1b53aa7c26fc714f6a76f66286ab19119c738e52bc75664f541b7b9405a4184"],["art.2f90d6950e.pck",27515568,"917756967201a24c7517a9f149227b33dc5df3b795873efa3a87cda4bb8fcbbe"],["art.d966715fa1.pck",15962412,"b255ee8d21231bfa96e9cbf7f15cd0d09b550b32ae956594c429d9005a1073b4"],["art.bddae56751.pck",10854768,"845ec42371551ab344d8259b296ca55e3dd95c15253fad1fc404a6dc7e289608"]]} -->
+<!-- cm-data {"build":1796713124,"file":"index.3206349743.pck","size":21807472,"sha256":"3206349743f618663e542b2417ed1ecdb658e07e88c52f635fd18b1a23c793f7","min_shell":3,"app":4,"arts":[["art.fe8fe84ef2.pck",32096872,"6f242ce102b1d8bd3397cfa3607471f7a99aa00dc2c20c3d3397d1e9260e942e"],["art.b62ece62f9.pck",25395968,"34d259e57ceee8da4a2a00a595bd5a1e5f509d592eb4b6b3d2dead389add15db"],["art.6f5a2cfb1c.pck",17242636,"7f56d52b66d736fcaca237ed9f0b316f8b0376f8f9f4f9e0ec46917c3b9d33b6"],["art.153763e142.pck",23318124,"466424a95527210455e05754fbaa55711c6d137d8d7e4bf1affbb27726aec1f6"],["art.a97c125ce2.pck",25900568,"915b584686156b72c572c6747df395cf7c54160ca6bd3ce3cb98538171cda867"],["art.4b88afd6a8.pck",21622532,"4298d0cc7b7ce275da16e9907e4e977381700760bfd636f636cf4492e47858ee"],["art.3f7d0196e5.pck",18086476,"6a802f835f6b5a494927709795f276a28682050105c1e8cc01e992bd4c57e69f"],["art.3f339117cd.pck",24117624,"99f1165d2438afaaf64e2b228e28c6add345ee3d9d96cd0d05923db415cc80bc"],["art.cf33e44e54.pck",23926864,"d1b53aa7c26fc714f6a76f66286ab19119c738e52bc75664f541b7b9405a4184"],["art.2f90d6950e.pck",27515568,"917756967201a24c7517a9f149227b33dc5df3b795873efa3a87cda4bb8fcbbe"],["art.d966715fa1.pck",15962412,"b255ee8d21231bfa96e9cbf7f15cd0d09b550b32ae956594c429d9005a1073b4"],["art.bddae56751.pck",10854768,"845ec42371551ab344d8259b296ca55e3dd95c15253fad1fc404a6dc7e289608"]]} -->
 <!-- What Facebook, Messenger, X and others show when the game's link is shared
      (they drop any words an app sends along and build a card from these). -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Chompimon">
 <meta property="og:title" content="Chompimon: Follow your cravings">
 <meta property="og:description" content="Discover delicious drinks, collect unique Chompimon and explore new restaurants. Play for free. Earn food &amp; drinks!">
-<meta property="og:url" content="https://dcvt7xmshbcef.cloudfront.net/">
-<meta property="og:image" content="https://dcvt7xmshbcef.cloudfront.net/index.png">
+<meta property="og:url" content="https://chompimon.malabar.ph/">
+<meta property="og:image" content="https://chompimon.malabar.ph/index.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="714">
 <meta name="twitter:card" content="summary_large_image">
@@ -157,7 +157,7 @@ body.cm-loading #cm-fs { display: none !important; }   /* (it would sit on the b
 // AND no heartbeat for a few seconds after it (a real crash) does.
 (() => {
   let lastBeat = 0, started = false, shown = "", suspect = 0, lastErr = "";
-  const BUILD = "92844cc153";
+  const BUILD = "3206349743";
   window.cmBeat = () => { lastBeat = Date.now(); started = true; if (shown === "slow" || shown === "dead") hide(); };
   const box = () => {
     let b = document.getElementById("cm-help");
@@ -357,7 +357,7 @@ addEventListener("DOMContentLoaded", () => {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"mainPack":"index.92844cc153.pck","fileSizes":{"index.92844cc153.pck":21801520,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"mainPack":"index.3206349743.pck","fileSizes":{"index.3206349743.pck":21807472,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
