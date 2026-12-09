@@ -263,4 +263,6 @@ share-royal-common.html
 share-royal-rare.html
 share-royal-epic.html
 share-royal-legendary.html
+promo-mechanics.html
+privacy.html
 chompimon.apk
