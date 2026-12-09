@@ -98,7 +98,7 @@ body {
      IN THE CITY only (sign-in and the Journal hub are played upright: the game
      says which with window.cmMode, see scripts/screen_mode.gd).
      at01.ttf is copied next to index.html when the web version is published. -->
-<!-- cm-data {"build":1796805192,"file":"index.916d1eb9a5.pck","size":21878464,"sha256":"916d1eb9a539bc978d45ef9bf25e88733a4e99a810b1727b474aa129ec3a7dbf","min_shell":3,"app":4,"arts":[["art.e219226bd7.pck",28701900,"6c2a056d3a24e49ffa4461d16483aec80e2f8f0c4c7b1fd23746380d5df7dd26"],["art.69afbe2df9.pck",19311388,"ecf0c580ace8476c1e2f1844135298415cd1d8e2b2bb5bb6313340584eb34621"],["art.28ece54aa3.pck",15768504,"2a6d6e5c5790f5da2703614f92815601404b5a0da9c20014c8222974e0919535"],["art.09ae98a1b3.pck",17755692,"4adb3de154e43391d1f237718571df26f928225dbd3b61813fc1ece7164def3e"],["art.8533daa948.pck",23611872,"398e5ac622e26f219fc685f13655fa1cac36b39d46fb60b67d6d976d3f30632e"],["art.d38fa7bb8f.pck",20505632,"9d5be9a1aa2884e771920a2cb3dd95a3f0ece67982a20cb4d1e8ab42b58ed058"],["art.791d71cc03.pck",15432888,"582cf1a623f3623587a4014922a48fce8f06b95d1714c94104435160e7aa27bd"],["art.82c07326b9.pck",19764980,"db0eb47ba352da2cd4121c13f5c9ae34c2e7afef706a23afb784d330006cb6f3"],["art.d3ac02ecb2.pck",20443732,"28b1df356e2a96e7627178faf4c4821f49ef9b0317f4abe2d2d9429d40a46cbc"],["art.97e0f12ecf.pck",25030744,"cf34f601461d0d0dd33f0c2caaa8a2c6436c5cb71eb6b45cb5bdae005836635e"],["art.d966715fa1.pck",15962412,"b255ee8d21231bfa96e9cbf7f15cd0d09b550b32ae956594c429d9005a1073b4"],["art.bddae56751.pck",10854768,"845ec42371551ab344d8259b296ca55e3dd95c15253fad1fc404a6dc7e289608"],["art.8095884ec0.pck",32838232,"03eb147c4a731eac23a3ead264bf0790c0bf2c90f5f59e0dd6b8d9ef776dd3ca"]]} -->
+<!-- cm-data {"build":1796811214,"file":"index.e983dfb326.pck","size":21879312,"sha256":"e983dfb326afbdfbd087c31836aaf3c1b47a1f6a2ffb25007ba0f0be254e2b6a","min_shell":3,"app":4,"arts":[["art.e219226bd7.pck",28701900,"6c2a056d3a24e49ffa4461d16483aec80e2f8f0c4c7b1fd23746380d5df7dd26"],["art.69afbe2df9.pck",19311388,"ecf0c580ace8476c1e2f1844135298415cd1d8e2b2bb5bb6313340584eb34621"],["art.28ece54aa3.pck",15768504,"2a6d6e5c5790f5da2703614f92815601404b5a0da9c20014c8222974e0919535"],["art.09ae98a1b3.pck",17755692,"4adb3de154e43391d1f237718571df26f928225dbd3b61813fc1ece7164def3e"],["art.8533daa948.pck",23611872,"398e5ac622e26f219fc685f13655fa1cac36b39d46fb60b67d6d976d3f30632e"],["art.d38fa7bb8f.pck",20505632,"9d5be9a1aa2884e771920a2cb3dd95a3f0ece67982a20cb4d1e8ab42b58ed058"],["art.791d71cc03.pck",15432888,"582cf1a623f3623587a4014922a48fce8f06b95d1714c94104435160e7aa27bd"],["art.82c07326b9.pck",19764980,"db0eb47ba352da2cd4121c13f5c9ae34c2e7afef706a23afb784d330006cb6f3"],["art.d3ac02ecb2.pck",20443732,"28b1df356e2a96e7627178faf4c4821f49ef9b0317f4abe2d2d9429d40a46cbc"],["art.97e0f12ecf.pck",25030744,"cf34f601461d0d0dd33f0c2caaa8a2c6436c5cb71eb6b45cb5bdae005836635e"],["art.d966715fa1.pck",15962412,"b255ee8d21231bfa96e9cbf7f15cd0d09b550b32ae956594c429d9005a1073b4"],["art.bddae56751.pck",10854768,"845ec42371551ab344d8259b296ca55e3dd95c15253fad1fc404a6dc7e289608"],["art.8095884ec0.pck",32838232,"03eb147c4a731eac23a3ead264bf0790c0bf2c90f5f59e0dd6b8d9ef776dd3ca"]]} -->
 <!-- What Facebook, Messenger, X and others show when the game's link is shared
      (they drop any words an app sends along and build a card from these). -->
 <meta property="og:type" content="website">
@@ -157,7 +157,7 @@ body.cm-loading #cm-fs { display: none !important; }   /* (it would sit on the b
 // AND no heartbeat for a few seconds after it (a real crash) does.
 (() => {
   let lastBeat = 0, started = false, shown = "", suspect = 0, lastErr = "";
-  const BUILD = "916d1eb9a5";
+  const BUILD = "e983dfb326";
   window.cmBeat = () => { lastBeat = Date.now(); started = true; if (shown === "slow" || shown === "dead") hide(); };
   const box = () => {
     let b = document.getElementById("cm-help");
@@ -357,7 +357,7 @@ addEventListener("DOMContentLoaded", () => {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"mainPack":"index.916d1eb9a5.pck","fileSizes":{"index.916d1eb9a5.pck":21878464,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"mainPack":"index.e983dfb326.pck","fileSizes":{"index.e983dfb326.pck":21879312,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
