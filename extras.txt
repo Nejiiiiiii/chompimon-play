@@ -376,4 +376,4 @@ share-icon-512.png
 manifest.json
 promo-mechanics.html
 privacy.html
-chompimon.apk
+loading-tall.jpg
