@@ -377,3 +377,5 @@ manifest.json
 promo-mechanics.html
 privacy.html
 loading-tall.jpg
+loading-wide.jpg
+chompimon.apk
